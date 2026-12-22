@@ -1,16 +1,16 @@
 {
-  "version": "0.1.48",
-  "notes": "Verity 0.1.48",
-  "pub_date": "2026-12-15T10:22:26Z",
+  "version": "0.1.66",
+  "notes": "Verity 0.1.66",
+  "pub_date": "2026-12-22T19:42:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVGdxamo4U3B5a1o0QW1uM1B1ZWZQRUlZSStBclRJN3BKcmJrajBCZDkybFpaUWl6VStoanc4MUFnNzd6U2xNLytBbGRGMUhIZ3dzZ0tHVGRQbjJvZGx5U3JHNHJIeFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI5MjAzCWZpbGU6VmVyaXR5XzAuMS40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ4Cm96alF1THNaZmhjYldLUEczRG9IYXBMQ2VHaEZVY3JST1FmV2lYWGNHdTlLcy9SV29sMVFFcG1mUEhYcE14SnlEYkhERys1SkpSSU1GZTQyTmszeENnPT0K",
-      "url": "https://github.com/SsaineSsan/verity-releases/releases/download/v0.1.48/Verity_0.1.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVGdxamo4U3B5a2FpQmN0SUUxMVlOeHdlbkEyQ1pSNTgxMHA3WXB1dWJsNXpZNGl4d3dqYjZ1emg4cEhYcS9pYTVNTDA2U3NlQXJBbFUxTVpsbmlxRUF2RUk5NVYxOGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4MDIxCWZpbGU6VmVyaXR5XzAuMS42Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjY2CjBxMVNhYVRuTzgwVHVoazlkVlZqZ2R2dVhQY1hvQXErNXZ2SlZFUTluS211NVFBQXNoeURuZ0JxQjUydXlydWM0SUJZOForL3EyRy9udCs1OHN4akFnPT0K",
+      "url": "https://github.com/SsaineSsan/verity-releases/releases/download/v0.1.66/Verity_0.1.66_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVGdxamo4U3B5a1o0QW1uM1B1ZWZQRUlZSStBclRJN3BKcmJrajBCZDkybFpaUWl6VStoanc4MUFnNzd6U2xNLytBbGRGMUhIZ3dzZ0tHVGRQbjJvZGx5U3JHNHJIeFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI5MjAzCWZpbGU6VmVyaXR5XzAuMS40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQ4Cm96alF1THNaZmhjYldLUEczRG9IYXBMQ2VHaEZVY3JST1FmV2lYWGNHdTlLcy9SV29sMVFFcG1mUEhYcE14SnlEYkhERys1SkpSSU1GZTQyTmszeENnPT0K",
-      "url": "https://github.com/SsaineSsan/verity-releases/releases/download/v0.1.48/Verity_0.1.48_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVGdxamo4U3B5a2FpQmN0SUUxMVlOeHdlbkEyQ1pSNTgxMHA3WXB1dWJsNXpZNGl4d3dqYjZ1emg4cEhYcS9pYTVNTDA2U3NlQXJBbFUxTVpsbmlxRUF2RUk5NVYxOGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTY4MDIxCWZpbGU6VmVyaXR5XzAuMS42Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjY2CjBxMVNhYVRuTzgwVHVoazlkVlZqZ2R2dVhQY1hvQXErNXZ2SlZFUTluS211NVFBQXNoeURuZ0JxQjUydXlydWM0SUJZOForL3EyRy9udCs1OHN4akFnPT0K",
+      "url": "https://github.com/SsaineSsan/verity-releases/releases/download/v0.1.66/Verity_0.1.66_x64-setup.exe"
     }
   },
-  "size": 15259628
+  "size": 15866102
 }
